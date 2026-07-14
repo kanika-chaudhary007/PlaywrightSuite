@@ -1,0 +1,69 @@
+{
+  "name": "my99-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for My99 application with multi-browser and multi-environment support",
+  "main": "index.js",
+  "scripts": {
+    "test": "cross-env NODE_OPTIONS=--max-old-space-size=8192 npx playwright test",
+    "test:allure": "cross-env NODE_OPTIONS=--max-old-space-size=8192 npx playwright test",
+    "test:headed": "cross-env NODE_OPTIONS=--max-old-space-size=8192 HEADLESS=false npx playwright test",
+    "test:headless": "HEADLESS=true npx playwright test",
+    "test:chromium": "BROWSER=chromium BROWSERS=chromium npx playwright test",
+    "test:firefox": "BROWSER=firefox BROWSERS=firefox npx playwright test",
+    "test:webkit": "BROWSER=webkit BROWSERS=webkit npx playwright test",
+    "test:all-browsers": "BROWSERS=chromium,firefox,webkit npx playwright test",
+    "test:dev": "ENV=dev npx playwright test",
+    "test:staging": "ENV=staging npx playwright test",
+    "test:prod": "ENV=prod npx playwright test",
+    "test:dev:all-browsers": "ENV=dev BROWSERS=chromium,firefox,webkit npx playwright test",
+    "test:staging:all-browsers": "ENV=staging BROWSERS=chromium,firefox,webkit npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "DEBUG=true npx playwright test --debug",
+    "test:project:chromium": "npx playwright test --project=chromium",
+    "test:project:firefox": "npx playwright test --project=firefox",
+    "test:project:webkit": "npx playwright test --project=webkit",
+    "test:desktop": "cross-env NODE_OPTIONS=--max-old-space-size=16384 WORKERS=1 npx playwright test --project=chromium-desktop",
+    "test:msite": "cross-env NODE_OPTIONS=--max-old-space-size=16384 WORKERS=1 npx playwright test --project=chromium-msite",
+    "test:desktop-msite": "concurrently \"npm run test:desktop\" \"npm run test:msite\"",
+    "test:bos": "npx playwright test tests/BOS/BOSDesktopNewRevampTest.spec.js tests/BOS/BOSOwnerMsite.spec.js --workers=2",
+    "test:pd": "cross-env NODE_OPTIONS=--max-old-space-size=8192 npx playwright test tests/PD/pdComponentsVerification.spec.js tests/PD/pdComponentsVerificationMsite.spec.js --workers=1",
+    "test:pd:report": "npm run test:pd && npm run allure:report",
+    "test:install": "npx playwright install",
+    "test:install:chromium": "npx playwright install chromium",
+    "test:install:firefox": "npx playwright install firefox",
+    "test:install:webkit": "npx playwright install webkit",
+    "install:chromium": "node scripts/install-chromium.js",
+    "allure:report": "node scripts/generate-allure-report.js",
+    "allure:open": "npx allure open ./allure-report",
+    "allure:open:serve": "node scripts/serve-allure-report.js",
+    "allure:serve": "allure serve ./allure-results",
+    "allure:clean": "rm -rf allure-results allure-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e",
+    "browser-automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0 || yarn >=1.22.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.0.10",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.3.3",
+    "cross-env": "^10.1.0",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0"
+  },
+  "packageManager": "yarn@3.6.4",
+  "dependencies": {
+    "mysql2": "^3.16.0",
+    "playwright": "^1.61.1"
+  }
+}
