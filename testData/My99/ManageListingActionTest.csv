@@ -1,0 +1,16 @@
+testName,phoneNumber,otp,userName
+Manage Listing Preview Actions Flow,1111111113,7982,Dealer
+Manage Listing Preview Actions Flow,1111111112,7982,Owner
+Manage Listing Preview Actions Flow,1111111116,7982,Builder
+Manage Listing Delete Actions Flow,1111111113,7982,Dealer
+Manage Listing Delete Actions Flow,1111111112,7982,Owner
+Manage Listing Delete Actions Flow,1111111116,7982,Builder
+Manage Listing Extend Actions Flow,1111111113,7982,Dealer
+Manage Listing Extend Actions Flow,1111111112,7982,Owner
+Manage Listing Extend Actions Flow,1111111116,7982,Builder
+Manage Listing Boost Actions Flow,1111111113,7982,Dealer
+Manage Listing Boost Actions Flow,1111111112,7982,Owner
+Manage Listing Boost Actions Flow,1111111116,7982,Builder
+Manage Listing Recall Actions Flow,1111111113,7982,Dealer
+Manage Listing Recall Actions Flow,1111111112,7982,Owner
+Manage Listing Recall Actions Flow,1111111116,7982,Builder

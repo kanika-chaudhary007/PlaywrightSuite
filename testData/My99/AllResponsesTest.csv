@@ -1,0 +1,49 @@
+testName,phoneNumber,otp,userName
+Validate All Responses,1111111113,7982,Dealer
+Validate All Responses,1111111112,7982,Owner
+Validate All Responses,1111111116,7982,Builder
+Validate All Listings Responses,1111111113,7982,Dealer
+Validate All Listings Responses,1111111112,7982,Owner
+Validate All Listings Responses,1111111116,7982,Builder
+Validate Plain Listings Responses,1111111113,7982,Dealer
+Validate Plain Listings Responses,1111111112,7982,Owner
+Validate Plain Listings Responses,1111111116,7982,Builder
+Validate Premium Listings Responses,1111111113,7982,Dealer
+Validate Premium Listings Responses,1111111112,7982,Owner
+Validate Premium Listings Responses,1111111116,7982,Builder
+Validate Infinity Listings Responses,1111111113,7982,Dealer
+Validate Infinity Listings Responses,1111111116,7982,Builder
+Validate AI Listings Responses,1111111113,7982,Dealer
+Validate Platinum Listings Responses,1111111112,7982,Owner
+Validate AI Listings Responses,1111111116,7982,Builder
+Validate All Product Responses,1111111113,7982,Dealer
+Validate All Product Responses,1111111112,7982,Owner
+Validate All Product Responses,1111111116,7982,Builder
+Validate Super Campaign Responses,1111111113,7982,Dealer
+Validate Super Campaign Responses,1111111116,7982,Builder
+Validate BBC Responses,1111111113,7982,Dealer
+Validate BBC Responses,1111111116,7982,Builder
+Validate SAB Responses,1111111113,7982,Dealer
+Validate SAB Responses,1111111116,7982,Builder
+Validate NPFPPG Responses,1111111113,7982,Dealer
+Validate NPFPPG Responses,1111111116,7982,Builder
+Validate Emailers Responses,1111111113,7982,Dealer
+Validate Emailers Responses,1111111112,7982,Owner
+Validate Emailers Responses,1111111116,7982,Builder
+Validate OmniAds Responses,1111111113,7982,Dealer
+Validate OmniAds Responses,1111111116,7982,Builder
+Validate View Behaviour Popup,1111111113,7982,Dealer
+Validate View Behaviour Popup,1111111112,7982,Owner
+Validate View Behaviour Popup,1111111116,7982,Builder
+Validate Download Responses Flow,1111111113,7982,Dealer
+Validate Download Responses Flow,1111111112,7982,Owner
+Validate Download Responses Flow,1111111116,7982,Builder
+Validate Update Status Flow,1111111113,7982,Dealer
+Validate Update Status Flow,1111111112,7982,Owner
+Validate Update Status Flow,1111111116,7982,Builder
+Validate Email Reply Flow,1111111113,7982,Dealer
+Validate Email Reply Flow,1111111112,7982,Owner
+Validate Email Reply Flow,1111111116,7982,Builder
+Validate Reported As Broker Flow,1111111113,7982,Dealer
+Validate Reported As Broker Flow,1111111112,7982,Owner
+Validate Reported As Broker Flow,1111111116,7982,Builder
